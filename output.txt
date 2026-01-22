@@ -1,0 +1,50 @@
+Dünýäniň häzirki zaman syýasy kartasynda näçe ýurt bar?	252	120	230	320
+Syýasy taýdan garaşsyz döwletler diýilýär:	özygtyýarly	koloniýalar	industrial	metropoliýallar
+Ýewropanyň kiçi döwletini kesgitläň.	Watikan	Bruneý	Portugaliýa	Italiýa
+Ilat boýunça ýurtlaryň dogry yzygiderliligini kesgitläň.	Hindistan, Hytaý, ABŞ	Hindistan, Braziliýa, Hytaý	Hytaý, ABŞ, Indoneziýa	Kanada, Italiýa, Singapur
+Aşakdaky ýurtlaryň arasynda iň uly meýdany boýunça döwleti kesgitläň.	Kanada	Hindistan	Braziliýa	Awstraliýa
+Ýarym adada ýerleşýän döwleti kesgitläň.	Italiýa	Hytaý	Owganystan	Mongoliýa
+Arhipelag-ýurtlary kesgitläň.	Ýaponiýa	Islandiýa	Şri-Lanka	Kuba
+Adada ýerleşýän döwlet.	Beýik Britaniýa	Fransiýa	Bolgariýa	Hytaý
+Dünýäde näçe federatiw döwlet bar?	27	30	35	40
+“Uly ýedilige” girmeýän döwleti kesgitläň.	Braziliýa	ABŞ	Kanada	Germaniýa
+Täze industrial döwleti kesgitläň.	Singapur	Mongoliýa	Hytaý	Hindistan
+Monarhyň güýji çäklendirilmedik dolandyryş görnüşi:	absolýut monarhiýa	teokratik monarhiýa	konstitusion monarhiýa	jogaplaryň hemmesi dogry
+Döwlet häkimiýetiniň ähli ýokary guramalary parlamentler –umumymilli wekilçilikli edaralar tarapyndan saýlanylýar ýa-da döredilýän döwlet dolandyrylyşynyň görnüşine näme diýilýär?	respublika	monarhiýa	konfederasiýa	jogaplaryň hemmesi dogry
+Döwlet özbaşdaklygynyň alamatlary bolmadyk dolandyryş-çäk birliklerinden	unitar döwlet	respublika	federatiw döwlet	jogaplaryň hemmesi dogry
+Umumy konstitusiýa,bitewi döwlet häkimiýet edaralary hereket edýär, bitewi	federatiw döwlet	respublika	unitar döwlet	jogaplaryň hemmesi dogry
+Aşakdaky ýurtlaryň haýsy federal dolandyryş görnüşi bolan ösen ýurtlar?	Germaniýa	Italiýa	Hytaý	Fransiýa
+Aşakdaky ýurtlaryň haýsy konstitusion monarhiýa?	Beýik Britaniýa	Polşa	Fransiýa	Rumyniýa
+20-nji asyrda aşakdaky ýurtlar haýsy döwletiň düzümine girdi: Ukraina, Gruziýa, Türkmenistan, Russiýa?	SSSR	Russiýa	Türkiye	jogaplaryň hemmesi dogry
+Döwlet gurluşynyň görnüşi bolup, onda ýokary döwlet häkimiýeti bir adama degişlidir we kada bolşy ýaly, nesilden- nesle geçýändöwlet gurluşynyň    görnüşine näme diýilýär?	monarhiýa	respublikan	unitar respublikan	jogaplaryň hemmesi dogry
+Tebigatyň adam durmuşy bilen gönüden-göni baglanyşykly we işjeňliginiň netijesinde üýtgedilen bölegine näme diýilýär?	geografik gurşaw	tebigatdan peýdalanmak	geografik barda	jogaplaryň hemmesi dogry
+Tebigy baýlyk mümkinçilikleriniň peýdalanylmagynyň ähli görnüşleriniň	tebigatdan peýdalanmak	tebigy gurşaw	çeşmeleriň elýeterliligi	geografik barda
+Tebigy baýlyklaryň gorlarynyň mukdary bilen ulanylyş geriminiň arasyndaky baglanyşyk:	çeşmeleriň elýeterliligi	tebigatdan peýdalanmak	tebigy gurşaw	geografik barda
+Adamyň gönüden- göni we gytaklaýyn özara baglanyşykda bolýan tebigy, tebigy-antropogen we antropogen obýektleriň, hadysalaryň we prosesleriň	daşky gurşaw	tebigy gurşaw	geografiki gurşaw	jogaplaryň hemmesi dogry
+Ähli tebigy baýlyklar bilen üpjün bolan ýurtlary saýlaň:	ABŞ	Awstraliýa	Hindistan	Müsür
+Mineral ýangyçlaryň ähli görnüşlerinden adamzat haýsylary bilen gowy üpjün edilen?	tebigy gaz	slanes	nebit	kömür
+Adamlar tarapyndan ulanylýan ýer meýdanynyň azalmagynyň esasy sebäbi näme?	çölleşmek hadysasy	ýeriň suw basmagy we duzlanmagy	ýaşaýyş jaý  we senagat ösüşi	jogaplaryň hemmesi dogry
+Ýer togalagynda tebigy baýlyklaryň paýlanyşy we ýerleşişi nähili?	paýlanylyşy we ýerleşişi deň däl	paýlanylyşy we ýerleşişi deň	paýlanylyşy we ýerleşişi aram	jogaplaryň hemmesi dogry
+Garaşsyz döwletleriň arkalaşygy (GDA) haýsy ýylda döredildi?	1991-nji ýylda	1990-njy ýylda	1992-nji ýylda	1993-nji ýylda
+“Demografik partlaýş” näme ?	ilatyň sanynyň çalt artmagy	Ýer ýüzünde ilatynyň yzygiderli ösüşi	Ýer ýüzünde ilatynyň garramagy netijesinde soňky 20-30 ýylda ölüm derejesiniň ýokarlanmagy	jogaplaryň hemmesi dogry
+Çaga dogluşyna gözegçilik etmegiň demografiki syýasatyny alyp barýan ýurtlar:	Hindistan	Awstraliýa	Hytaý	Russiýa
+Haýsy ýurtlara demografik partlaýyş hadysasy has mahsus?	ösýän	ykdysady taýdan ösen	industrial ýurtlary	jogaplaryň hemmesi dogry
+Diňe  bir şäherleriň we şäher ilatynyň köpelmegi däl-de, ýurduň durmuşynda şäheriň ähmiýetiniň artmagyna näme diýilýär?	urbanizasiýa	aglomerasiýa	konsentrasiýa	megapolis
+Dünýäde iň uly (ilat sany boýunça) şäher:	Mehiko   şäheri	Bombaý  şäheri	Nýu-York   şäheri	San-Paulo şäheri
+Häzirki zaman dünýäde ilatyň migrasiýasynyň esasy sebäbi:	ykdysady – durmuş	milli	syýasy	jogaplaryň hemmesi dogry
+Dünýäde iň giň ýaýran din:	hristiançylyk	yslam	buddizm	konfusiançylyk
+Ýer togalagynyň gury ýer böleginde ilatyň ortaça gürlügi (1 km2 adam) näçe?	53	20	105	130
+Doglanlaryň sany bilen ýogalanlaryň sanynyň arasyndaky tapawudyna näme  diýilýär?	tebigy köpeliş	demografik partlaýyş	urbanizasiýa	migrasiýa
+Milli (etnik) aýratynlyklary jemgyýetiň haýsy utgaşmalary bilen häsiýetlendirilýär?	jogaplaryň hemmesi dogry	medeni we etnik şahsyýet aýratynlyklary bilen	tutýan meýdany bilen	umumy dil we gündelik durmuşyň aýratynlyklary bilen
+Dünýäde üç sany esasy däne ekinleri kesgitläň.	bugdaý, şaly, mekgejöwen	şaly, arpa, bugdaý	arpa, süle, merjimek	süle,şaly,mekgejöwen
+Haýsy pudaklarda balyk we deňiz önümlerini çig mal hökmünde ulanýarlar?	azyk senagaty	maşyngurluşyk senagaty	ýeňil senagaty	dokma toplumy
+Aziýa sebitinde näçe sany döwlet bar?	40	30	50	60
+Aziýanyň ykdysady taýdan ösen döwleti.	Ýaponiýa	Hindistan	Laos	Mongoliýa
+Dünýädäki iň uly nebit baýlygy Aziýanyň haýsy ýurtlaryň paýyna düşýär?	Kuweýt we BAE (Birleşen Arap Emirligi)	Gazagystan we Mongoliýa	Täjigistan we Nepal	Owganystan we Hindistan
+Ilatyň gürlügi Aziýanyň  haýsy ýurdunda köp?	Bangladeş	Hindistan	Hytaý	Ýaponiýa
+Ilat sany boýunça ABŞ dünýäde ___ ýerde durýar	3	4	5	6
+ABŞ-da ştatlaryň sany:	50	40	48	52
+ABŞ-nyň ýerli ilaty:	indeýler	afroamerikanlar	meksikanlar	aborigenler
+ABŞ-da kömür gazyp alýan esasy sebit:	Appalaç daglary	Kolorado platosy	Kölleşen sebiti	jogaplaryň hemmesi dogry
+ABŞ-nyň “Awtoulag paýtagty”:	Detroýt	Los-Anželes	Nýu-York	Çikago
+Latyn Amerikada meýdany boýunça iň uly döwleti?	Braziliýa	Argentina	Boliwiýa	Kolumbiýa

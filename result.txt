@@ -1,0 +1,4 @@
+
+#Question   RightAnswer wrongAnswer1    wrongAnswer2    wrongAnswer3
+Fiziki jisimleri düzüjilere näme diýilýär?  maddalar    dykyzlyk    eredijiler  gap-gaçlar
+Hemişelik fiziki häsiýetlere eýe bolan maddalara nähili maddalar diýilýär?  arassa maddalar garyndyly maddalar  bir jynsly maddalar bir jynsly däl maddalar
